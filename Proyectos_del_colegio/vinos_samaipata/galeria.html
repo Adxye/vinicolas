@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Vinos de Samaipata</title>
+    <link rel="stylesheet" href="galeria.css"> <!-- Tu CSS existente -->
+    <style>
+        /* Estilos adicionales para galería */
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin: 2rem 0;
+        }
+
+        .vino-card {
+            background-color: #fffaf0;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .vino-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+        }
+
+        .vino-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .vino-card h3 {
+            margin: 0.5rem 1rem;
+            font-weight: 600;
+            color: #5e2129;
+        }
+
+        .vino-card p {
+            margin: 0.5rem 1rem 1rem 1rem;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Vinos de Samaipata – Galería</h1>
+        <div id="linea_1"></div>
+    </header>
+
+    <main>
+        <p>
+            Explora nuestra selección de vinos artesanales de Samaipata. Cada botella refleja la pasión, tradición y calidad de las bodegas locales.
+        </p>
+
+        <div class="galeria">
+            <!-- Viñedos Mileta -->
+            <div class="vino-card">
+                <img src="https://wineluck.com/wp-content/uploads/2024/03/mileto.crianza_2022_bodegas.alvia_.jpg" alt="Viñedos Mileta - Vino Tinto">
+                <h3>Viñedos Mileta - Tinto</h3>
+                <p>Vino dulce y cálido, elaborado artesanalmente, ideal para compartir momentos acogedores.</p>
+            </div>
+
+            <div class="vino-card">
+                <img src="https://wineluck.com/wp-content/uploads/2024/03/mileto.blanco_2019_bodegas.alvia_.jpg" alt="Viñedos Mileta - Vino Blanco">
+                <h3>Viñedos Mileta - Blanco</h3>
+                <p>Vino fresco y ligero, con notas frutales que reflejan el terroir de Samaipata.</p>
+            </div>
+
+            <!-- Bodegas Landsuá -->
+            <div class="vino-card">
+                <img src="https://www.bodegaslandsua.com/wp-content/uploads/2022/06/castilla_merlot.png" alt="Bodegas Landsuá - Merlot">
+                <h3>Landsuá - Merlot</h3>
+                <p>Vino tinto con carácter, equilibrado y elegante, perfecto para maridar con carnes rojas.</p>
+            </div>
+
+            <div class="vino-card">
+                <img src="https://www.bodegaslandsua.com/wp-content/uploads/2022/06/parras_cabernet-480x480.png" alt="Bodegas Landsuá - Cabernet Sauvignon">
+                <h3>Landsuá - Cabernet Sauvignon</h3>
+                <p>Reserva de cuerpo completo, con aromas complejos y notas de frutos maduros.</p>
+            </div>
+
+            <div class="vino-card">
+                <img src="https://www.bodegaslandsua.com/wp-content/uploads/2022/06/Chardonnay.png" alt="Bodegas Landsuá - Chardonnay">
+                <h3>Landsuá - Chardonnay</h3>
+                <p>Vino blanco aromático, fresco y elegante, ideal para acompañar pescados y mariscos.</p>
+            </div>
+
+            <!-- Viñedos 1750 -->
+            <div class="vino-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZuLtN0AZQQMERue8m8p4fodVZAwo8iA_Szw&s" alt="Viñedos 1750 - Tannat">
+                <h3>Viñedos 1750 - Tannat</h3>
+                <p>Vino tinto intenso, con notas de frutos negros y taninos firmes, premiado internacionalmente.</p>
+            </div>
+
+            <div class="vino-card">
+                <img src="data:image/jpeg;base64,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" alt="Viñedos 1750 - Syrah">
+                <h3>Viñedos 1750 - Syrah</h3>
+                <p>Vino tinto con aromas a frutas negras y delicados toques especiados, expresión del terroir boliviano.</p>
+            </div>
+
+            <div class="vino-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX0VN02M_kNZ4lOGZb7EMNbSJ1iUytmItGWw&s" alt="Viñedos 1750 - Torrontés">
+                <h3>Viñedos 1750 - Torrontés</h3>
+                <p>Blanco aromático y floral, ideal para acompañar comidas ligeras y mariscos.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div id="linea"></div>
+        <p>© 2025 Vinos de Samaipata – Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
